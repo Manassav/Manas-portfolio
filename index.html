@@ -52,6 +52,16 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
 .blobs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .blobs i{position:absolute;width:46vmax;height:46vmax;border-radius:50%;filter:blur(90px);opacity:.22;background:var(--ac);top:-15vmax;left:-10vmax;animation:fl 18s ease-in-out infinite alternate}
 .blobs i+i{background:var(--ac2);top:auto;left:auto;bottom:-18vmax;right:-12vmax;animation-duration:24s}
+.hero{position:relative}
+.av{position:absolute;right:0;top:50px;width:210px;height:210px}
+.avi{width:100%;height:100%;border-radius:50%;overflow:hidden;background:linear-gradient(135deg,var(--ac),var(--ac2));padding:4px;animation:bob 4s ease-in-out infinite;box-shadow:0 14px 40px rgba(79,70,229,.35)}
+.avi:hover{animation-play-state:paused}
+.avi>*{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.wave{position:absolute;right:-6px;bottom:6px;font-size:34px;transform-origin:70% 70%;animation:wv 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+@keyframes wv{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-10deg)}50%{transform:rotate(8deg)}}
+@media (min-width:801px){.hero>*:not(.av):not(.stats){max-width:calc(100% - 240px)}}
+@media (max-width:800px){.av{position:relative;top:0;width:150px;height:150px;margin:0 auto 14px}}
 .pg{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));z-index:9}
 .badge{box-shadow:0 0 0 0 var(--ac);animation:pu 2.6s infinite}
 .chip{transition:transform .2s,border-color .2s}.chip:hover{transform:translateY(-3px);border-color:var(--ac)}
@@ -60,6 +70,13 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+.cf{position:relative;height:430px;perspective:1100px;touch-action:pan-y;user-select:none;outline:none}
+.cf .grp{position:absolute;left:50%;top:20px;width:300px;height:300px;margin:0 0 0 -150px;border-radius:22px;padding:24px;overflow:hidden;background:linear-gradient(145deg,var(--c1),var(--c2));color:#fff;cursor:pointer;will-change:transform;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .5s;box-shadow:0 24px 50px rgba(0,0,0,.3);-webkit-box-reflect:below 4px linear-gradient(transparent 62%,rgba(255,255,255,.28))}
+.cf .grp h4{color:#fff;font-size:22px;text-transform:none;letter-spacing:-.02em;margin:0 0 14px}
+.cf .chip{background:rgba(255,255,255,.2);border:0;color:#fff;font-size:13px}
+.cfn{display:flex;justify-content:center;align-items:center;gap:20px;font-weight:600}
+.cfn button{width:42px;height:42px;border-radius:50%;font-size:22px;line-height:1}
+@media (max-width:600px){.cf{height:380px}.cf .grp{width:240px;height:260px;margin-left:-120px}}
 </style>
 </head>
 <body>
@@ -71,6 +88,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
 </nav>
 <main>
 <section class="hero" id="about">
+<div class="av"><div class="avi" id="avi"></div><span class="wave">👋</span></div>
 <small><span data-t="hi"></span></small>
 <h1>Manas Sav</h1>
 <div class="role">Senior Software Engineer · Java · Spring Boot · Angular · Kafka · AWS · GenAI</div>
@@ -161,6 +179,27 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 document.querySelectorAll(".hero>*,h2,.job,.grp,.cert,.note,#contact .btn").forEach(function(e,i){e.classList.add("rv");e.style.transitionDelay=(i%4)*90+"ms";io.observe(e)});
 })();
 document.querySelectorAll(".lg[data-f]").forEach(function(s){var t=s.textContent,f=s.dataset.f,c=[f+".png",f+".svg","logos/"+f+".png","logos/"+f+".svg"],n=0,i=new Image();i.alt=t;i.onload=function(){s.textContent="";s.classList.add("im");s.appendChild(i)};i.onerror=function(){if(++n<c.length)i.src=c[n]};i.src=c[0]});
+(function(){var h=document.getElementById("avi"),f="memoji",c=[[f+".mp4","v"],[f+".webm","v"],[f+".png","i"],[f+".webp","i"],[f+".gif","i"],["MSLogo.png","i"]],n=0;
+function t(){if(n>=c.length){h.parentNode.style.display="none";return}var u=c[n++],e;
+if(u[1]==="v"){e=document.createElement("video");e.muted=true;e.loop=true;e.autoplay=true;e.playsInline=true;e.setAttribute("playsinline","");e.onloadeddata=function(){h.appendChild(e);if(e.play)e.play().catch(function(){})};e.onerror=t;e.src=u[0]}
+else{e=new Image();e.alt="Manas Sav";e.onload=function(){h.appendChild(e)};e.onerror=t;e.src=u[0]}}
+t()})();
+(function(){var g=[].slice.call(document.querySelectorAll("#skills .grp")),n=g.length;if(!n)return;
+var cf=document.createElement("div");cf.className="cf";cf.tabIndex=0;g[0].parentNode.insertBefore(cf,g[0]);
+var P=[["#0071e3","#5ac8fa"],["#bf5af2","#ff375f"],["#30d158","#0a84ff"],["#ff9f0a","#ff453a"],["#5e5ce6","#64d2ff"],["#ff375f","#ff9f0a"]],cur=0,mv=0,x0=null;
+g.forEach(function(e,i){e.classList.remove("rv");e.style.transitionDelay="";e.style.setProperty("--c1",P[i%6][0]);e.style.setProperty("--c2",P[i%6][1]);cf.appendChild(e);e.addEventListener("click",function(){if(!mv)go(i)})});
+var bar=document.createElement("div");bar.className="cfn";bar.innerHTML='<button class="t" aria-label="Previous">‹</button><span></span><button class="t" aria-label="Next">›</button>';cf.after(bar);
+var lb=bar.children[1];
+function go(i){cur=Math.max(0,Math.min(n-1,i));g.forEach(function(e,k){var d=k-cur,a=Math.abs(d),s=d<0?-1:1;
+e.style.transform=d===0?"translateZ(120px)":"translateX("+(s*(170+a*55))+"px) translateZ(-"+(60+a*40)+"px) rotateY("+(-s*62)+"deg)";
+e.style.zIndex=n-a;e.style.opacity=a>3?0:1;e.style.pointerEvents=a>3?"none":"auto"});
+lb.textContent=g[cur].querySelector("h4").textContent+" · "+(cur+1)+"/"+n}
+bar.children[0].onclick=function(){go(cur-1)};bar.children[2].onclick=function(){go(cur+1)};
+cf.addEventListener("pointerdown",function(e){x0=e.clientX});
+addEventListener("pointerup",function(e){if(x0!==null){var d=e.clientX-x0;if(Math.abs(d)>40){mv=1;setTimeout(function(){mv=0},60);go(cur+(d<0?1:-1))}x0=null}});
+cf.addEventListener("keydown",function(e){if(e.key==="ArrowRight")go(cur+1);if(e.key==="ArrowLeft")go(cur-1)});
+cf.addEventListener("wheel",function(e){if(Math.abs(e.deltaX)>Math.abs(e.deltaY)&&Math.abs(e.deltaX)>20){e.preventDefault();go(cur+(e.deltaX>0?1:-1))}},{passive:false});
+go(2)})();
 var sel=document.getElementById("lang");
 Object.keys(L).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=L[k][0];sel.appendChild(o)});
 function apply(k){
