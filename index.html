@@ -5,6 +5,8 @@
 <title>Manas Sav · Senior Software Engineer</title>
 <meta name="claude:search" content="Personal portfolio website of Manas Sav, a senior Java and Spring Boot software engineer. Shows experience, skills, certifications and contact details. Available in ten European languages via a language switcher. Resembles a developer CV or one-page personal site.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preload" as="image" href="memoji.webp" fetchpriority="high">
+<link rel="preload" as="image" href="MSLogo.webp">
 <link rel="icon" type="image/png" href="MSLogo.png">
 <link rel="apple-touch-icon" href="MSLogo.png">
 <meta name="description" content="Manas Sav – Senior Software Engineer (Java, Spring Boot, Angular, Kafka, AWS, GenAI). Open to relocation across Europe.">
@@ -50,7 +52,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
 .lg.im::before{display:none}.lg img{height:32px;max-width:130px;object-fit:contain;display:block}
 .ar{color:var(--mu)}a.cert{display:block;color:var(--tx);transition:border-color .2s}a.cert:hover{border-color:var(--ac)}a.lg:hover{box-shadow:0 4px 14px rgba(0,0,0,.18)}.cr{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 14px}.cr .lg{border-color:var(--c)}
 .blobs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.blobs i{position:absolute;width:46vmax;height:46vmax;border-radius:50%;filter:blur(90px);opacity:.22;background:var(--ac);top:-15vmax;left:-10vmax;animation:fl 18s ease-in-out infinite alternate}
+.blobs i{position:absolute;width:34vmax;height:34vmax;border-radius:50%;filter:blur(60px);transform:translateZ(0);opacity:.22;background:var(--ac);top:-15vmax;left:-10vmax;animation:fl 18s ease-in-out infinite alternate}
 .blobs i+i{background:var(--ac2);top:auto;left:auto;bottom:-18vmax;right:-12vmax;animation-duration:24s}
 .hero{position:relative}
 .av{position:absolute;right:0;top:50px;width:210px;height:210px}
@@ -81,7 +83,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
 </head>
 <body>
 <nav>
-<b class="brand"><img src="MSLogo.png" alt="MS logo" onerror="this.style.display='none'">Manas Sav</b>
+<b class="brand"><img src="MSLogo.webp" alt="MS logo" onerror="this.style.display='none'">Manas Sav</b>
 <a href="#about" data-t="nA"></a><a href="#exp" data-t="nE"></a><a href="#skills" data-t="nS"></a><a href="#contact" data-t="nC"></a>
 <select id="lang" aria-label="Language"></select>
 <button class="t" id="th" aria-label="Theme">◐</button>
@@ -178,8 +180,8 @@ function count(b){var n=+b.dataset.n,s=b.dataset.s||"";if(rm){b.textContent=n+s;
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add("in");io.unobserve(t);t.querySelectorAll("b[data-n]").forEach(count);setTimeout(function(){t.style.transitionDelay=""},1300)}})},{threshold:.12});
 document.querySelectorAll(".hero>*,h2,.job,.grp,.cert,.note,#contact .btn").forEach(function(e,i){e.classList.add("rv");e.style.transitionDelay=(i%4)*90+"ms";io.observe(e)});
 })();
-document.querySelectorAll(".lg[data-f]").forEach(function(s){var t=s.textContent,f=s.dataset.f,c=[f+".png",f+".svg","logos/"+f+".png","logos/"+f+".svg"],n=0,i=new Image();i.alt=t;i.onload=function(){s.textContent="";s.classList.add("im");s.appendChild(i)};i.onerror=function(){if(++n<c.length)i.src=c[n]};i.src=c[0]});
-(function(){var h=document.getElementById("avi"),f="memoji",c=[[f+".mp4","v"],[f+".webm","v"],[f+".png","i"],[f+".webp","i"],[f+".gif","i"],["MSLogo.png","i"]],n=0;
+document.querySelectorAll(".lg[data-f]").forEach(function(s){var t=s.textContent,f=s.dataset.f,c=[f+".webp",f+".png",f+".svg"],n=0,i=new Image();i.alt=t;i.onload=function(){s.textContent="";s.classList.add("im");s.appendChild(i)};i.onerror=function(){if(++n<c.length)i.src=c[n]};i.src=c[0]});
+(function(){var h=document.getElementById("avi"),f="memoji",c=[[f+".webp","i"],[f+".png","i"],[f+".gif","i"],[f+".mp4","v"],[f+".webm","v"],["MSLogo.webp","i"]],n=0;
 function t(){if(n>=c.length){h.parentNode.style.display="none";return}var u=c[n++],e;
 if(u[1]==="v"){e=document.createElement("video");e.muted=true;e.loop=true;e.autoplay=true;e.playsInline=true;e.setAttribute("playsinline","");e.onloadeddata=function(){h.appendChild(e);if(e.play)e.play().catch(function(){})};e.onerror=t;e.src=u[0]}
 else{e=new Image();e.alt="Manas Sav";e.onload=function(){h.appendChild(e)};e.onerror=t;e.src=u[0]}}
