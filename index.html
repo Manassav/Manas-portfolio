@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Manas Sav · Senior Software Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Manas Sav, a senior Java and Spring Boot software engineer. Shows experience, skills, certifications and contact details. Available in ten European languages via a language switcher. Resembles a developer CV or one-page personal site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Manas Sav – Senior Software Engineer (Java, Spring Boot, Angular, Kafka, AWS, GenAI). Open to relocation across Europe.">
+<style>
+:root{--bg:#f7f8fb;--card:#fff;--tx:#14182a;--mu:#5b6379;--ac:#4f46e5;--ac2:#06b6d4;--bd:#e3e6ef;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c0f1c;--card:#141830;--tx:#eef0fa;--mu:#9aa2bd;--ac:#8b85ff;--ac2:#22d3ee;--bd:#252a48}}
+:root[data-theme="dark"]{--bg:#0c0f1c;--card:#141830;--tx:#eef0fa;--mu:#9aa2bd;--ac:#8b85ff;--ac2:#22d3ee;--bd:#252a48}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac);text-decoration:none}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:18px;align-items:center;padding:12px 5vw;background:var(--card);border-bottom:1px solid var(--bd);flex-wrap:wrap}
+nav b{margin-right:auto}nav a{color:var(--mu);font-size:14px}nav a:hover{color:var(--ac)}
+select,button.t{background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:6px 8px;font:inherit;font-size:14px;cursor:pointer}
+main{max-width:980px;margin:0 auto;padding:0 5vw 60px}
+.hero{padding:70px 0 40px}
+.hero small{color:var(--mu)}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.1;margin:.2em 0;background:linear-gradient(90deg,var(--ac),var(--ac2),var(--ac)) 0 0/200% auto;animation:sh 6s linear infinite;-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:1.15rem;font-weight:600}
+.badge{display:inline-block;margin:14px 0;padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid var(--ac);color:var(--ac);font-size:14px}
+.hero p{max-width:720px;color:var(--mu)}
+.btn{display:inline-block;margin:6px 8px 0 0;padding:10px 20px;border-radius:10px;background:var(--ac);color:#fff;font-weight:600}
+.btn.o{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:30px 0}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px}
+.stat b{display:block;font-size:2rem;color:var(--ac)}.stat span{color:var(--mu);font-size:14px}
+h2{font-size:1.6rem;margin:56px 0 18px}
+.job{background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--ac);border-radius:14px;padding:20px;margin-bottom:16px}
+.job h3{margin:0}.job .m{color:var(--mu);font-size:14px}.job p{margin:.5em 0;font-weight:500}
+.job ul{margin:8px 0 0;padding-left:20px;color:var(--mu);font-size:15px}
+.grp{margin-bottom:14px}.grp h4{margin:0 0 6px;font-size:14px;color:var(--mu);text-transform:uppercase;letter-spacing:.05em}
+.chip{display:inline-block;margin:3px 4px 3px 0;padding:4px 12px;border-radius:99px;background:var(--card);border:1px solid var(--bd);font-size:14px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.cert{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px}
+.note{color:var(--mu);font-size:13px;margin-top:10px}
+footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
+@keyframes sh{to{background-position:200% center}}
+@keyframes fl{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+@keyframes pu{70%{box-shadow:0 0 0 10px transparent}}
+.lgs{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.lg{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:4px 12px;border-radius:8px;background:#fff;border:1px solid var(--bd);color:var(--c);font-weight:700;font-size:14px}
+.lg::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--c)}
+.lg.im::before{display:none}.lg img{height:32px;max-width:130px;object-fit:contain;display:block}
+.ar{color:var(--mu)}a.cert{display:block;color:var(--tx);transition:border-color .2s}a.cert:hover{border-color:var(--ac)}a.lg:hover{box-shadow:0 4px 14px rgba(0,0,0,.18)}.cr{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 14px}.cr .lg{border-color:var(--c)}
+.blobs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.blobs i{position:absolute;width:46vmax;height:46vmax;border-radius:50%;filter:blur(90px);opacity:.22;background:var(--ac);top:-15vmax;left:-10vmax;animation:fl 18s ease-in-out infinite alternate}
+.blobs i+i{background:var(--ac2);top:auto;left:auto;bottom:-18vmax;right:-12vmax;animation-duration:24s}
+.pg{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));z-index:9}
+.badge{box-shadow:0 0 0 0 var(--ac);animation:pu 2.6s infinite}
+.chip{transition:transform .2s,border-color .2s}.chip:hover{transform:translateY(-3px);border-color:var(--ac)}
+.btn:hover{box-shadow:0 6px 18px rgba(79,70,229,.35)}
+.job:hover{box-shadow:0 8px 28px rgba(79,70,229,.18)}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+<b>Manas Sav</b>
+<a href="#about" data-t="nA"></a><a href="#exp" data-t="nE"></a><a href="#skills" data-t="nS"></a><a href="#contact" data-t="nC"></a>
+<select id="lang" aria-label="Language"></select>
+<button class="t" id="th" aria-label="Theme">◐</button>
+</nav>
+<main>
+<section class="hero" id="about">
+<small><span data-t="hi"></span></small>
+<h1>Manas Sav</h1>
+<div class="role">Senior Software Engineer · Java · Spring Boot · Angular · Kafka · AWS · GenAI</div>
+<div class="badge" data-t="reloc"></div>
+<div class="cr"><a class="lg" style="--c:#c74634" data-f="oracle-java" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=E64301DF7647EF3C03D502AEBCFED244E1C0312F227BB6807399F0DE0DC5B3E1" target="_blank" rel="noopener">Oracle Java SE 17 Certified</a><a class="lg" style="--c:#d97757" data-f="anthropic" href="https://www.credly.com/badges/42e89d51-8999-4988-9a01-2a5614fc8b15" target="_blank" rel="noopener">Claude Certified Architect</a><a class="lg" style="--c:#0078d4" data-f="azure" href="https://www.credly.com/badges/23000f05-a945-44f1-a282-2c6695ee9118" target="_blank" rel="noopener">Microsoft Azure AZ-900</a><a class="lg" style="--c:#4285f4" data-f="google" href="https://me.developers.google.com/u/manassav" target="_blank" rel="noopener">Google Developer Badges</a></div>
+<p data-t="sum"></p>
+<a class="btn" href="#contact" data-t="cta"></a>
+<a class="btn o" href="https://www.linkedin.com/in/manas-sav-06682399/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn o" href="Manas_Sav_Resume.pdf" download data-t="dl"></a>
+<div class="stats">
+<div class="stat"><b data-n="6" data-s="+">6+</b><span data-t="y"></span></div>
+<div class="stat"><b>79→94%</b><span data-t="cv"></span></div>
+<div class="stat"><b>2MB→160KB</b><span data-t="pl"></span></div>
+<div class="stat"><b data-n="4" data-s="">4</b><span data-t="ce"></span></div>
+</div>
+</section>
+
+<section id="exp">
+<h2 data-t="exT"></h2>
+<div class="job"><div class="lgs"><span class="lg" style="--c:#0f766e" data-f="solugenix">Solugenix</span><span class="ar">→</span><span class="lg" style="--c:#00a3e0" data-f="marsh">Marsh McLennan</span></div><h3>Senior Software Engineer · Solugenix</h3><div class="m">UK Fiduciary &amp; Skelta (Marsh &amp; McLennan) · Indore · 07/2025 – <span data-t="pr"></span></div>
+<p data-t="j1"></p><ul><li>Java 17 Records &amp; Sealed Classes for type-safe Kafka claim events</li><li>Server-side pagination/sorting + DB indexing across Angular and Spring Boot</li><li>Docker → AWS ECR → Amazon EKS multi-cluster releases; Copilot-assisted tests lifted coverage 79% → 94%</li></ul></div>
+<div class="job"><div class="lgs"><span class="lg" style="--c:#007cc3" data-f="infosys">Infosys</span><span class="ar">→</span><span class="lg" style="--c:#cd040b" data-f="verizon">Verizon</span></div><h3>Associate Consultant · Infosys</h3><div class="m">Verizon Omega · Pune · 09/2023 – 07/2025</div>
+<p data-t="j2"></p><ul><li>Non-blocking Spring WebFlux / Reactor APIs for high-load, multi-node throughput</li><li>Experience-layer HLD cut payloads from 2MB to 160KB, plus Redis caching</li><li>Kafka partitions, consumer groups and transactional messaging; SonarQube quality gates in CI</li></ul></div>
+<div class="job"><div class="lgs"><span class="lg" style="--c:#c74634" data-f="oracle">Oracle</span><span class="ar">→</span><span class="lg" style="--c:#00aeef" data-f="barclays">Barclays</span></div><h3>Associate Consultant · Oracle</h3><div class="m">Barclays VAM · Pune · 05/2022 – 09/2023</div>
+<p data-t="j3"></p><ul><li>Java 17 pattern matching for CHAPS and BACS payment routing</li><li>Virtual Account Management module with Spring Data JPA hierarchies</li><li>Spring Security with OAuth2, JWT, TLS and OWASP; Oracle DB tuning</li></ul></div>
+<div class="job"><div class="lgs"><span class="lg" style="--c:#1a4ca1" data-f="cognizant">Cognizant</span><span class="ar">→</span><span class="lg" style="--c:#333" data-f="apple">Apple Inc.</span></div><h3>Programmer Analyst · Cognizant</h3><div class="m">Apple iLog Webservices · Chennai · 12/2020 – 05/2022</div>
+<p data-t="j4"></p><ul><li>MongoDB replication, sharding, indexing and aggregation pipelines</li><li>Exception-management framework improving reliability by 89%</li><li>Java 8 Streams/Lambdas modernization; ITSM-compliant Jenkins release pipelines</li></ul></div>
+<div class="note" data-t="note"></div>
+</section>
+
+<section id="skills">
+<h2 data-t="skT"></h2>
+<div class="grp"><h4>Backend</h4><span class="chip">Java 8/17/21</span><span class="chip">Spring Boot</span><span class="chip">Spring WebFlux</span><span class="chip">Spring Security</span><span class="chip">Spring Data JPA</span><span class="chip">Spring AI</span><span class="chip">Hibernate</span><span class="chip">JUnit</span><span class="chip">Mockito</span></div>
+<div class="grp"><h4>Frontend</h4><span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Bootstrap</span></div>
+<div class="grp"><h4>Messaging &amp; Data</h4><span class="chip">Kafka</span><span class="chip">RabbitMQ</span><span class="chip">Redis</span><span class="chip">MongoDB</span><span class="chip">Oracle DB</span><span class="chip">MySQL</span></div>
+<div class="grp"><h4>Cloud &amp; DevOps</h4><span class="chip">AWS ECR/EKS</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">Jenkins</span><span class="chip">Azure</span><span class="chip">Maven</span></div>
+<div class="grp"><h4>Architecture &amp; Security</h4><span class="chip">Microservices</span><span class="chip">Event-driven</span><span class="chip">HLD/LLD</span><span class="chip">Distributed systems</span><span class="chip">OAuth2</span><span class="chip">JWT</span><span class="chip">OWASP</span><span class="chip">ELK</span><span class="chip">Datadog</span></div>
+<div class="grp"><h4>AI</h4><span class="chip">GitHub Copilot</span><span class="chip">Claude</span><span class="chip">MCP</span><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">FAISS</span><span class="chip">Azure OpenAI</span></div>
+
+<h2 data-t="ceT"></h2>
+<div class="certs">
+<a class="cert" href="https://www.credly.com/badges/42e89d51-8999-4988-9a01-2a5614fc8b15" target="_blank" rel="noopener">Claude Certified Architect – Foundations ↗<br><small>Anthropic</small></a>
+<a class="cert" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=E64301DF7647EF3C03D502AEBCFED244E1C0312F227BB6807399F0DE0DC5B3E1" target="_blank" rel="noopener">Oracle Certified Professional: Java SE 17 Developer ↗</a>
+<div class="cert">Oracle Certified Java Associate (Java SE 8)</div>
+<a class="cert" href="https://www.credly.com/badges/23000f05-a945-44f1-a282-2c6695ee9118" target="_blank" rel="noopener">Microsoft Azure Fundamentals (AZ-900) ↗</a>
+<a class="cert" href="https://me.developers.google.com/u/manassav" target="_blank" rel="noopener">Google Developer Badges ↗<br><small>Google Developer Program</small></a>
+</div>
+<h2 data-t="edT"></h2>
+<div class="cert" data-t="edu"></div>
+</section>
+
+<section id="contact">
+<h2 data-t="ctT"></h2>
+<a class="btn" href="mailto:Manas.sav@gmail.com">Manas.sav@gmail.com</a>
+<a class="btn o" href="tel:+918319138762">+91 8319138762</a>
+<a class="btn o" href="https://www.linkedin.com/in/manas-sav-06682399/" target="_blank" rel="noopener">LinkedIn profile</a>
+</section>
+</main>
+<footer>© 2026 Manas Sav · Indore, India</footer>
+
+<script>
+var L={
+en:["English",{nA:"About",nE:"Experience",nS:"Skills",nC:"Contact",hi:"Hi, I’m",reloc:"Open to relocation across Europe · Employer visa sponsorship required",sum:"Oracle Certified Java professional with 6 years of experience building scalable, event-driven microservices and REST APIs with Java, Spring Boot and Kafka on Docker, Kubernetes and AWS. I focus on resilient distributed systems, database performance and the responsible use of AI tooling.",cta:"Let’s talk",y:"Years of experience",cv:"Test coverage reached",pl:"Payload size reduction",ce:"Certifications",exT:"Experience",skT:"Skills",ceT:"Certifications",edT:"Education",edu:"B.E. Computer Science & Engineering — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8.14)",ctT:"Contact",pr:"Present",note:"Technical details are kept in English, the industry standard.",j1:"Claims platform: event-driven Kafka pipelines, Angular + Spring Boot, EKS.",j2:"Telecom orders: reactive APIs, Kafka, Redis experience layer.",j3:"Banking payments: CHAPS/BACS routing, Angular, Spring Security.",j4:"Apple iLog: Java/Spring/MongoDB microservices, Jenkins CI/CD."}],
+de:["Deutsch",{nA:"Über mich",nE:"Erfahrung",nS:"Skills",nC:"Kontakt",hi:"Hallo, ich bin",reloc:"Offen für einen Umzug nach Europa · Visa-Sponsoring durch den Arbeitgeber erforderlich",sum:"Oracle-zertifizierter Java-Entwickler mit 6 Jahren Erfahrung in skalierbaren, ereignisgesteuerten Microservices und REST-APIs mit Java, Spring Boot und Kafka auf Docker, Kubernetes und AWS. Mein Fokus: ausfallsichere verteilte Systeme, Datenbank-Performance und verantwortungsvoller KI-Einsatz.",cta:"Sprechen wir",y:"Jahre Erfahrung",cv:"Testabdeckung erreicht",pl:"Weniger Payload",ce:"Zertifizierungen",exT:"Berufserfahrung",skT:"Kenntnisse",ceT:"Zertifikate",edT:"Ausbildung",edu:"B.E. Informatik — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Kontakt",pr:"Heute",note:"Technische Details bleiben auf Englisch, dem Branchenstandard.",j1:"Schadenplattform: ereignisgesteuerte Kafka-Pipelines, Angular + Spring Boot, EKS.",j2:"Telekom-Bestellungen: reaktive APIs, Kafka, Redis-Experience-Layer.",j3:"Zahlungsverkehr: CHAPS/BACS-Routing, Angular, Spring Security.",j4:"Apple iLog: Java/Spring/MongoDB-Microservices, Jenkins CI/CD."}],
+fr:["Français",{nA:"À propos",nE:"Expérience",nS:"Compétences",nC:"Contact",hi:"Bonjour, je suis",reloc:"Ouvert à une relocalisation en Europe · Parrainage de visa par l’employeur requis",sum:"Professionnel Java certifié Oracle avec 6 ans d’expérience dans la création de microservices événementiels et d’API REST évolutifs avec Java, Spring Boot et Kafka sur Docker, Kubernetes et AWS. Je me concentre sur les systèmes distribués résilients, la performance des bases de données et l’usage responsable de l’IA.",cta:"Parlons-en",y:"Années d’expérience",cv:"Couverture de tests atteinte",pl:"Réduction de la charge utile",ce:"Certifications",exT:"Expérience",skT:"Compétences",ceT:"Certifications",edT:"Formation",edu:"Diplôme d’ingénieur en informatique — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Contact",pr:"Aujourd’hui",note:"Les détails techniques restent en anglais, standard du secteur.",j1:"Plateforme sinistres : pipelines Kafka événementiels, Angular + Spring Boot, EKS.",j2:"Commandes télécoms : API réactives, Kafka, couche d’expérience Redis.",j3:"Paiements bancaires : routage CHAPS/BACS, Angular, Spring Security.",j4:"Apple iLog : microservices Java/Spring/MongoDB, CI/CD Jenkins."}],
+es:["Español",{nA:"Sobre mí",nE:"Experiencia",nS:"Habilidades",nC:"Contacto",hi:"Hola, soy",reloc:"Disponible para reubicarme en Europa · Se requiere patrocinio de visado del empleador",sum:"Profesional Java certificado por Oracle con 6 años de experiencia creando microservicios orientados a eventos y APIs REST escalables con Java, Spring Boot y Kafka sobre Docker, Kubernetes y AWS. Me centro en sistemas distribuidos resilientes, rendimiento de bases de datos y uso responsable de la IA.",cta:"Hablemos",y:"Años de experiencia",cv:"Cobertura de pruebas lograda",pl:"Reducción del tamaño de datos",ce:"Certificaciones",exT:"Experiencia",skT:"Habilidades",ceT:"Certificaciones",edT:"Formación",edu:"Ingeniería en Informática — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Contacto",pr:"Actualidad",note:"Los detalles técnicos se mantienen en inglés, el estándar del sector.",j1:"Plataforma de siniestros: pipelines Kafka orientados a eventos, Angular + Spring Boot, EKS.",j2:"Pedidos de telecom: APIs reactivas, Kafka, capa de experiencia con Redis.",j3:"Pagos bancarios: enrutamiento CHAPS/BACS, Angular, Spring Security.",j4:"Apple iLog: microservicios Java/Spring/MongoDB, CI/CD con Jenkins."}],
+it:["Italiano",{nA:"Chi sono",nE:"Esperienza",nS:"Competenze",nC:"Contatti",hi:"Ciao, sono",reloc:"Disponibile al trasferimento in Europa · Necessario sponsor per il visto da parte del datore di lavoro",sum:"Professionista Java certificato Oracle con 6 anni di esperienza nella creazione di microservizi event-driven e API REST scalabili con Java, Spring Boot e Kafka su Docker, Kubernetes e AWS. Mi concentro su sistemi distribuiti resilienti, prestazioni dei database e uso responsabile dell’IA.",cta:"Parliamone",y:"Anni di esperienza",cv:"Copertura dei test raggiunta",pl:"Riduzione del payload",ce:"Certificazioni",exT:"Esperienza",skT:"Competenze",ceT:"Certificazioni",edT:"Formazione",edu:"Laurea in Ingegneria Informatica — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Contatti",pr:"Oggi",note:"I dettagli tecnici restano in inglese, lo standard del settore.",j1:"Piattaforma sinistri: pipeline Kafka event-driven, Angular + Spring Boot, EKS.",j2:"Ordini telecom: API reattive, Kafka, livello di esperienza con Redis.",j3:"Pagamenti bancari: routing CHAPS/BACS, Angular, Spring Security.",j4:"Apple iLog: microservizi Java/Spring/MongoDB, CI/CD Jenkins."}],
+pt:["Português",{nA:"Sobre",nE:"Experiência",nS:"Competências",nC:"Contacto",hi:"Olá, eu sou",reloc:"Disponível para mudança para a Europa · Necessário patrocínio de visto pelo empregador",sum:"Profissional Java certificado Oracle com 6 anos de experiência na criação de microsserviços orientados a eventos e APIs REST escaláveis com Java, Spring Boot e Kafka em Docker, Kubernetes e AWS. Foco-me em sistemas distribuídos resilientes, desempenho de bases de dados e uso responsável de IA.",cta:"Vamos conversar",y:"Anos de experiência",cv:"Cobertura de testes alcançada",pl:"Redução do tamanho dos dados",ce:"Certificações",exT:"Experiência",skT:"Competências",ceT:"Certificações",edT:"Formação",edu:"Engenharia Informática — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Contacto",pr:"Atual",note:"Os detalhes técnicos mantêm-se em inglês, o padrão do setor.",j1:"Plataforma de sinistros: pipelines Kafka orientados a eventos, Angular + Spring Boot, EKS.",j2:"Encomendas de telecom: APIs reativas, Kafka, camada de experiência Redis.",j3:"Pagamentos bancários: encaminhamento CHAPS/BACS, Angular, Spring Security.",j4:"Apple iLog: microsserviços Java/Spring/MongoDB, CI/CD Jenkins."}],
+nl:["Nederlands",{nA:"Over mij",nE:"Ervaring",nS:"Vaardigheden",nC:"Contact",hi:"Hallo, ik ben",reloc:"Open voor verhuizing naar Europa · Visumsponsoring door werkgever vereist",sum:"Oracle-gecertificeerd Java-professional met 6 jaar ervaring in het bouwen van schaalbare, event-driven microservices en REST-API’s met Java, Spring Boot en Kafka op Docker, Kubernetes en AWS. Mijn focus: veerkrachtige gedistribueerde systemen, databaseprestaties en verantwoord gebruik van AI.",cta:"Laten we praten",y:"Jaar ervaring",cv:"Testdekking bereikt",pl:"Kleinere payload",ce:"Certificeringen",exT:"Ervaring",skT:"Vaardigheden",ceT:"Certificeringen",edT:"Opleiding",edu:"B.E. Computer Science & Engineering — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Contact",pr:"Heden",note:"Technische details blijven in het Engels, de industriestandaard.",j1:"Claimsplatform: event-driven Kafka-pipelines, Angular + Spring Boot, EKS.",j2:"Telecombestellingen: reactieve API’s, Kafka, Redis-experience-laag.",j3:"Bankbetalingen: CHAPS/BACS-routering, Angular, Spring Security.",j4:"Apple iLog: Java/Spring/MongoDB-microservices, Jenkins CI/CD."}],
+pl:["Polski",{nA:"O mnie",nE:"Doświadczenie",nS:"Umiejętności",nC:"Kontakt",hi:"Cześć, jestem",reloc:"Gotowy na przeprowadzkę do Europy · Wymagane wsparcie pracodawcy w uzyskaniu wizy",sum:"Programista Java z certyfikatem Oracle i 6-letnim doświadczeniem w budowaniu skalowalnych mikroserwisów zdarzeniowych i API REST w Java, Spring Boot i Kafka na Dockerze, Kubernetes i AWS. Skupiam się na odpornych systemach rozproszonych, wydajności baz danych i odpowiedzialnym użyciu AI.",cta:"Porozmawiajmy",y:"Lat doświadczenia",cv:"Osiągnięte pokrycie testami",pl:"Redukcja rozmiaru odpowiedzi",ce:"Certyfikaty",exT:"Doświadczenie",skT:"Umiejętności",ceT:"Certyfikaty",edT:"Wykształcenie",edu:"Inżynier informatyki — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Kontakt",pr:"Obecnie",note:"Szczegóły techniczne pozostają po angielsku, jako standard branżowy.",j1:"Platforma roszczeń: potoki Kafka, Angular + Spring Boot, EKS.",j2:"Zamówienia telekom: reaktywne API, Kafka, warstwa Redis.",j3:"Płatności bankowe: routing CHAPS/BACS, Angular, Spring Security.",j4:"Apple iLog: mikroserwisy Java/Spring/MongoDB, CI/CD Jenkins."}],
+sv:["Svenska",{nA:"Om mig",nE:"Erfarenhet",nS:"Kompetens",nC:"Kontakt",hi:"Hej, jag är",reloc:"Öppen för flytt till Europa · Arbetsgivaren måste sponsra visum",sum:"Oracle-certifierad Java-utvecklare med 6 års erfarenhet av skalbara, händelsedrivna mikrotjänster och REST-API:er med Java, Spring Boot och Kafka på Docker, Kubernetes och AWS. Jag fokuserar på motståndskraftiga distribuerade system, databasprestanda och ansvarsfull användning av AI.",cta:"Låt oss prata",y:"År av erfarenhet",cv:"Uppnådd testtäckning",pl:"Mindre payload",ce:"Certifieringar",exT:"Erfarenhet",skT:"Kompetens",ceT:"Certifieringar",edT:"Utbildning",edu:"B.E. datateknik — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Kontakt",pr:"Nu",note:"Tekniska detaljer behålls på engelska, branschstandarden.",j1:"Skadeplattform: händelsedrivna Kafka-flöden, Angular + Spring Boot, EKS.",j2:"Telekombeställningar: reaktiva API:er, Kafka, Redis-lager.",j3:"Bankbetalningar: CHAPS/BACS-routing, Angular, Spring Security.",j4:"Apple iLog: Java/Spring/MongoDB-mikrotjänster, Jenkins CI/CD."}],
+ro:["Română",{nA:"Despre",nE:"Experiență",nS:"Competențe",nC:"Contact",hi:"Salut, sunt",reloc:"Deschis relocării în Europa · Este necesar sponsorizarea vizei de către angajator",sum:"Profesionist Java certificat Oracle, cu 6 ani de experiență în construirea de microservicii event-driven și API-uri REST scalabile cu Java, Spring Boot și Kafka pe Docker, Kubernetes și AWS. Mă concentrez pe sisteme distribuite reziliente, performanța bazelor de date și utilizarea responsabilă a AI.",cta:"Să vorbim",y:"Ani de experiență",cv:"Acoperire de teste atinsă",pl:"Reducerea dimensiunii datelor",ce:"Certificări",exT:"Experiență",skT:"Competențe",ceT:"Certificări",edT:"Educație",edu:"Inginer informatician — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Contact",pr:"Prezent",note:"Detaliile tehnice rămân în engleză, standardul industriei.",j1:"Platformă de daune: fluxuri Kafka event-driven, Angular + Spring Boot, EKS.",j2:"Comenzi telecom: API-uri reactive, Kafka, strat Redis.",j3:"Plăți bancare: rutare CHAPS/BACS, Angular, Spring Security.",j4:"Apple iLog: microservicii Java/Spring/MongoDB, CI/CD Jenkins."}],
+cs:["Čeština",{nA:"O mně",nE:"Zkušenosti",nS:"Dovednosti",nC:"Kontakt",hi:"Ahoj, jsem",reloc:"Ochota přestěhovat se do Evropy · Vyžadována víza sponzorovaná zaměstnavatelem",sum:"Java vývojář s certifikací Oracle a 6 lety zkušeností s tvorbou škálovatelných událostmi řízených mikroslužeb a REST API v Javě, Spring Bootu a Kafce na Dockeru, Kubernetes a AWS. Zaměřuji se na odolné distribuované systémy, výkon databází a odpovědné využití AI.",cta:"Pojďme si promluvit",y:"Let zkušeností",cv:"Dosažené pokrytí testy",pl:"Menší velikost odpovědi",ce:"Certifikace",exT:"Zkušenosti",skT:"Dovednosti",ceT:"Certifikace",edT:"Vzdělání",edu:"Inženýr informatiky — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopál (CGPA 8,14)",ctT:"Kontakt",pr:"Současnost",note:"Technické detaily zůstávají v angličtině, jako průmyslový standard.",j1:"Platforma pro škody: událostmi řízené toky Kafka, Angular + Spring Boot, EKS.",j2:"Telekomunikační objednávky: reaktivní API, Kafka, vrstva Redis.",j3:"Bankovní platby: směrování CHAPS/BACS, Angular, Spring Security.",j4:"Apple iLog: mikroslužby Java/Spring/MongoDB, Jenkins CI/CD."}],
+el:["Ελληνικά",{nA:"Σχετικά",nE:"Εμπειρία",nS:"Δεξιότητες",nC:"Επικοινωνία",hi:"Γεια, είμαι ο",reloc:"Διαθέσιμος για μετεγκατάσταση στην Ευρώπη · Απαιτείται χορήγηση βίζας από τον εργοδότη",sum:"Επαγγελματίας Java πιστοποιημένος από την Oracle με 6 χρόνια εμπειρίας στην ανάπτυξη κλιμακούμενων microservices βασισμένων σε γεγονότα και REST API με Java, Spring Boot και Kafka σε Docker, Kubernetes και AWS. Εστιάζω σε ανθεκτικά κατανεμημένα συστήματα, απόδοση βάσεων δεδομένων και υπεύθυνη χρήση AI.",cta:"Ας μιλήσουμε",y:"Χρόνια εμπειρίας",cv:"Κάλυψη δοκιμών",pl:"Μείωση μεγέθους δεδομένων",ce:"Πιστοποιήσεις",exT:"Εμπειρία",skT:"Δεξιότητες",ceT:"Πιστοποιήσεις",edT:"Εκπαίδευση",edu:"Μηχανικός Πληροφορικής — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Επικοινωνία",pr:"Σήμερα",note:"Οι τεχνικές λεπτομέρειες παραμένουν στα αγγλικά, το πρότυπο του κλάδου.",j1:"Πλατφόρμα αποζημιώσεων: pipelines Kafka βασισμένα σε γεγονότα, Angular + Spring Boot, EKS.",j2:"Παραγγελίες τηλεπικοινωνιών: αντιδραστικά API, Kafka, επίπεδο Redis.",j3:"Τραπεζικές πληρωμές: δρομολόγηση CHAPS/BACS, Angular, Spring Security.",j4:"Apple iLog: microservices Java/Spring/MongoDB, Jenkins CI/CD."}],
+da:["Dansk",{nA:"Om mig",nE:"Erfaring",nS:"Kompetencer",nC:"Kontakt",hi:"Hej, jeg er",reloc:"Åben for flytning til Europa · Visumsponsorering fra arbejdsgiver påkrævet",sum:"Oracle-certificeret Java-udvikler med 6 års erfaring med skalerbare, hændelsesdrevne mikrotjenester og REST-API’er i Java, Spring Boot og Kafka på Docker, Kubernetes og AWS. Jeg fokuserer på robuste distribuerede systemer, databaseydelse og ansvarlig brug af AI.",cta:"Lad os tale sammen",y:"Års erfaring",cv:"Opnået testdækning",pl:"Mindre payload",ce:"Certificeringer",exT:"Erfaring",skT:"Kompetencer",ceT:"Certificeringer",edT:"Uddannelse",edu:"B.E. datalogi — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Kontakt",pr:"Nu",note:"Tekniske detaljer er på engelsk, som er branchestandarden.",j1:"Skadesplatform: hændelsesdrevne Kafka-flows, Angular + Spring Boot, EKS.",j2:"Telekomordrer: reaktive API’er, Kafka, Redis-lag.",j3:"Banktransaktioner: CHAPS/BACS-routing, Angular, Spring Security.",j4:"Apple iLog: Java/Spring/MongoDB-mikrotjenester, Jenkins CI/CD."}],
+fi:["Suomi",{nA:"Minusta",nE:"Kokemus",nS:"Osaaminen",nC:"Yhteystiedot",hi:"Hei, olen",reloc:"Valmis muuttamaan Eurooppaan · Työnantajan viisumituki vaaditaan",sum:"Oracle-sertifioitu Java-ammattilainen, jolla on 6 vuoden kokemus skaalautuvien tapahtumapohjaisten mikropalvelujen ja REST-rajapintojen rakentamisesta Javalla, Spring Bootilla ja Kafkalla Dockerissa, Kubernetesissa ja AWS:ssä. Keskityn kestäviin hajautettuihin järjestelmiin, tietokantojen suorituskykyyn ja tekoälyn vastuulliseen käyttöön.",cta:"Jutellaan",y:"Vuotta kokemusta",cv:"Saavutettu testikattavuus",pl:"Pienempi kuormakoko",ce:"Sertifikaattia",exT:"Kokemus",skT:"Osaaminen",ceT:"Sertifikaatit",edT:"Koulutus",edu:"Tietotekniikan insinööri — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (CGPA 8,14)",ctT:"Yhteystiedot",pr:"Nyt",note:"Tekniset yksityiskohdat pidetään englanniksi, alan standardina.",j1:"Vahinkoalusta: tapahtumapohjaiset Kafka-virrat, Angular + Spring Boot, EKS.",j2:"Telekomtilaukset: reaktiiviset rajapinnat, Kafka, Redis-kerros.",j3:"Pankkimaksut: CHAPS/BACS-reititys, Angular, Spring Security.",j4:"Apple iLog: Java/Spring/MongoDB-mikropalvelut, Jenkins CI/CD."}]
+};
+var CV={en:"Download CV",de:"Lebenslauf (PDF)",fr:"Télécharger le CV",es:"Descargar CV",it:"Scarica CV",pt:"Descarregar CV",nl:"CV downloaden",pl:"Pobierz CV",sv:"Ladda ner CV",ro:"Descarcă CV",cs:"Stáhnout CV",el:"Λήψη βιογραφικού",da:"Download CV",fi:"Lataa CV"};
+Object.keys(CV).forEach(function(k){L[k][1].dl=CV[k]});
+(function(){
+var R=document.documentElement,rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+R.classList.add("js");
+var bl=document.createElement("div");bl.className="blobs";bl.innerHTML="<i></i><i></i>";document.body.appendChild(bl);
+var pg=document.createElement("div");pg.className="pg";document.body.appendChild(pg);
+addEventListener("scroll",function(){var h=R.scrollHeight-innerHeight;pg.style.width=(h>0?scrollY/h*100:0)+"%"},{passive:true});
+function count(b){var n=+b.dataset.n,s=b.dataset.s||"";if(rm){b.textContent=n+s;return}var t0=performance.now();(function f(t){var p=Math.min((t-t0)/1200,1);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)})(t0)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add("in");io.unobserve(t);t.querySelectorAll("b[data-n]").forEach(count);setTimeout(function(){t.style.transitionDelay=""},1300)}})},{threshold:.12});
+document.querySelectorAll(".hero>*,h2,.job,.grp,.cert,.note,#contact .btn").forEach(function(e,i){e.classList.add("rv");e.style.transitionDelay=(i%4)*90+"ms";io.observe(e)});
+})();
+document.querySelectorAll(".lg[data-f]").forEach(function(s){var t=s.textContent,f=s.dataset.f,c=[f+".png",f+".svg","logos/"+f+".png","logos/"+f+".svg"],n=0,i=new Image();i.alt=t;i.onload=function(){s.textContent="";s.classList.add("im");s.appendChild(i)};i.onerror=function(){if(++n<c.length)i.src=c[n]};i.src=c[0]});
+var sel=document.getElementById("lang");
+Object.keys(L).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=L[k][0];sel.appendChild(o)});
+function apply(k){
+  if(!L[k])k="en";
+  document.documentElement.lang=k;sel.value=k;
+  document.querySelectorAll("[data-t]").forEach(function(e){var v=L[k][1][e.dataset.t];if(v)e.textContent=v});
+  try{localStorage.setItem("lang",k)}catch(e){}
+}
+var saved=null;try{saved=localStorage.getItem("lang")}catch(e){}
+var nav=(navigator.language||"en").slice(0,2).toLowerCase();
+apply(saved||nav);
+sel.addEventListener("change",function(){apply(sel.value)});
+document.getElementById("th").addEventListener("click",function(){
+  var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;
+  r.dataset.theme=d?"light":"dark";
+});
+</script>
+</body>
+</html>
