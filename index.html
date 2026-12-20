@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preload" as="image" href="memoji.webp" fetchpriority="high">
 <link rel="preload" as="image" href="MSLogo.webp">
-<link rel="icon" type="image/png" href="MSLogo.png">
+<link rel="icon" id="fav" type="image/webp" href="MSLogo.webp">
 <link rel="apple-touch-icon" href="MSLogo.png">
 <meta name="description" content="Manas Sav – Senior Software Engineer (Java, Spring Boot, Angular, Kafka, AWS, GenAI). Open to relocation across Europe.">
 <style>
@@ -101,12 +101,90 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
 .job.arc .xp{flex:none;width:130px;height:8px}
 .cfn span{display:block;width:min(300px,56vw);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cfn button{flex:none}
+#contact h2{margin-bottom:4px}
+.mk{font-size:clamp(2.4rem,9vw,6rem);line-height:1.2;letter-spacing:-.03em;font-weight:800;margin:10px 0 34px}
+.mk span{background:#f7dde6;color:#0d1933;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 .12em}
+.cp{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border-radius:99px;font-size:1.15rem;font-weight:500;color:#0d1933;box-shadow:0 10px 24px rgba(0,0,0,.14);margin:0 12px 14px 0;transition:transform .2s,box-shadow .2s}
+.cp:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.2)}.cp .in{font-size:1.4rem;line-height:1}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bl:#2c2c35;--bt:#fff}}
+:root[data-theme="dark"]{--bl:#2c2c35;--bt:#fff}
+.chat{display:flex;flex-direction:column;gap:12px;max-width:620px;margin:0 auto;padding:20px 22px;background:var(--card);border:1px solid var(--bd);border-radius:28px}
+.ts{text-align:center;font-size:12px;color:var(--mu);font-weight:600}
+.who{font-size:11px;color:var(--mu);margin:0 14px -6px}.who.l{align-self:flex-start}.who.r{align-self:flex-end}
+.chat .bub{position:relative;z-index:0;max-width:80%;padding:11px 18px;border:0;border-radius:22px;font-size:16px;line-height:1.35;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.bub.l{align-self:flex-start;background:var(--bl,#e9e9eb);color:var(--bt,#000);border-bottom-left-radius:6px}
+.bub.r{align-self:flex-end;background:#0a84ff;color:#fff;border-bottom-right-radius:6px}
+.chat a.bub{cursor:pointer}
+.bub::before,.bub::after{content:"";position:absolute;inset:0;border-radius:inherit;background:inherit;z-index:-1;opacity:0;pointer-events:none}
+.bub:hover{transform:scale(1.07) rotate(-.6deg)}
+.bub:hover::before{animation:ech 1.1s ease-out infinite}.bub:hover::after{animation:ech 1.1s ease-out .35s infinite}
+@keyframes ech{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(1.4,1.55)}}
+.tb{position:absolute;top:-14px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:15px;background:var(--bl,#e9e9eb);box-shadow:0 2px 8px rgba(0,0,0,.25);transform:scale(0);transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.bub.l .tb{right:-10px}.bub.r .tb{left:-10px}.bub:hover .tb{transform:scale(1)}
+.typ{align-self:flex-start;display:flex;gap:5px;padding:14px 18px;border-radius:20px;border-bottom-left-radius:6px;background:var(--bl,#e9e9eb)}
+.typ i{width:8px;height:8px;border-radius:50%;background:#8e8e93;animation:td 1.2s infinite}.typ i:nth-child(2){animation-delay:.2s}.typ i:nth-child(3){animation-delay:.4s}
+@keyframes td{30%{transform:translateY(-5px);opacity:.5}}
+@keyframes pop{from{opacity:0;transform:scale(.6) translateY(20px)}}
+.chat:not(.go) .bub,.chat:not(.go) .typ,.chat:not(.go) .who{opacity:0}
+.chat.go .bub,.chat.go .typ,.chat.go .who{animation:pop .5s cubic-bezier(.34,1.56,.64,1) backwards}
+.wal{position:relative;max-width:440px;margin:0 auto;perspective:900px;touch-action:pan-y;opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}
+.wal.go{opacity:1;transform:none}
+.wst{position:absolute;inset:0;border-radius:24px;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.s1{background:linear-gradient(135deg,#3b2f8f,#0a84ff);transform:translateY(16px) scale(.95)}
+.s2{background:linear-gradient(135deg,#1c1c3a,#3b2f8f);transform:translateY(30px) scale(.9)}
+.wal:hover .s1{transform:translate(-20px,34px) rotate(-5deg) scale(.96)}
+.wal:hover .s2{transform:translate(20px,62px) rotate(5deg) scale(.93)}
+.wp{position:relative;z-index:1;overflow:hidden;padding:22px;border-radius:24px;color:#fff;background:linear-gradient(135deg,#1c1c3a,#3b2f8f 55%,#0a84ff);box-shadow:0 24px 50px rgba(0,0,0,.35);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s}
+.wal:not(:hover) .wp{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.sh{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,30%) var(--my,20%),rgba(255,255,255,.35),transparent 45%)}
+.wp>*{position:relative}.wp>.sh{position:absolute}
+.wt{display:flex;justify-content:space-between;font-size:13px;font-weight:600;opacity:.9}
+.vf{background:rgba(255,255,255,.2);padding:3px 10px;border-radius:99px;font-size:12px}
+.wu{margin-top:18px;font-size:13px;opacity:.8}.wd{font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin-top:4px}
+.wr{display:flex;align-items:center;gap:22px;margin-top:18px}.rings{width:112px;height:112px;flex:none}
+.wf{display:flex;flex-direction:column;gap:10px}.wf small{display:block;font-size:10px;letter-spacing:.12em;opacity:.7}.wf b{font-size:18px}
+.tk{fill:none;stroke-width:9;opacity:.22}
+.rg{fill:none;stroke-width:9;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transform:rotate(-90deg);transform-origin:60px 60px;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}
+.r2{transition-delay:.2s}.r3{transition-delay:.4s}
+.wal.go .r1{stroke-dashoffset:18.6}.wal.go .r2,.wal.go .r3{stroke-dashoffset:0}
+.lg2{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font-size:11px;opacity:.85}.lg2 span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--d);margin-right:5px}
+.cap{text-align:center;color:var(--mu);font-size:14px;margin-top:84px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.tc{position:relative;overflow:hidden;height:340px;border-radius:28px;padding:24px;color:#fff;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 18px 40px rgba(0,0,0,.25);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.tc:hover{transform:scale(1.02)}
+.tc::before{content:"";position:absolute;inset:-60%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.3),transparent 38%),radial-gradient(circle at 72% 62%,rgba(255,255,255,.18),transparent 42%);animation:sp 22s linear infinite}
+.tc::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/44px 44px;-webkit-mask:linear-gradient(transparent,#000 70%);mask:linear-gradient(transparent,#000 70%);animation:gr 6s linear infinite}
+.tc>*{position:relative;z-index:1}
+.tl{position:absolute!important;top:24px;left:24px;font:700 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em}
+.ti{position:absolute!important;top:20px;right:20px;width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:32px;background:rgba(255,255,255,.2)}
+.tt h3{font-size:1.7rem;letter-spacing:-.02em;margin:0}.tt p{margin:4px 0 14px;opacity:.9}
+.get{display:inline-block;background:var(--ac);color:#fff;font-weight:700;font-size:14px;padding:6px 26px;border-radius:99px;cursor:pointer}.tc .get{background:#fff;color:#0a84ff}
+.bd{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transition:opacity .5s}
+.sheet{position:fixed;z-index:51;overflow-x:hidden;overflow-y:auto;background:linear-gradient(135deg,var(--c1),var(--c2));color:var(--tx);transition:top .55s cubic-bezier(.2,.8,.2,1),left .55s cubic-bezier(.2,.8,.2,1),width .55s cubic-bezier(.2,.8,.2,1),height .55s cubic-bezier(.2,.8,.2,1),border-radius .55s}
+.x{position:sticky;top:10px;display:block;margin:10px 10px -46px auto;width:36px;height:36px;border-radius:50%;border:0;background:rgba(0,0,0,.35);color:#fff;cursor:pointer;z-index:3;font-size:16px}
+.pn{margin-top:190px;min-height:calc(100% - 190px);background:var(--card);border-radius:28px 28px 0 0;padding:0 28px 40px;opacity:0;transition:opacity .35s}.sheet.on .pn{opacity:1}
+.ph{display:flex;gap:20px;align-items:flex-end;margin-top:-56px}
+.ic{width:112px;height:112px;border-radius:26px;display:grid;place-items:center;font-size:54px;flex:none;border:4px solid var(--card);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.ph h3{font-size:26px;margin:0;letter-spacing:-.02em}.ph p{margin:2px 0 8px;color:var(--mu)}
+.cells{display:flex;margin:26px 0;border-block:1px solid var(--bd);padding:14px 0}
+.cells>div{flex:1;text-align:center;padding:0 8px;min-width:0}.cells>div+div{border-left:1px solid var(--bd)}
+.cells small{display:block;font-size:10px;letter-spacing:.12em;color:var(--mu)}.cells b{font-size:16px;overflow-wrap:anywhere}
+.pn h4{font-size:22px;margin:24px 0 12px}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.shot{flex:none;width:240px;height:320px;border-radius:22px;scroll-snap-align:start;padding:20px;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;text-align:center}
+.shot.dk{background:#1c1c3a}.shot .big{font-size:34px;letter-spacing:-.02em}
+.fb{font-style:normal;background:rgba(255,255,255,.2);padding:6px 14px;border-radius:12px;font-size:14px}.shot em{font-style:normal;opacity:.7}
+.vr{color:var(--mu)}.wn{padding-left:20px;margin:8px 0 0;line-height:1.7}
+.wn li.cur>span:first-child::after{content:"▍";animation:bl .8s steps(1) infinite}.wn .gh{visibility:hidden}
+@media (max-width:600px){.pn{padding:0 18px 30px}.ic{width:88px;height:88px;font-size:42px}}
+.lgi{background:#fff!important;padding:6px}.ic.lgi{padding:10px}
+.lgi img{width:100%;height:100%;object-fit:contain;display:block;border-radius:inherit}
 </style>
 </head>
 <body>
 <nav>
 <b class="brand"><img src="MSLogo.webp" alt="MS logo" onerror="this.style.display='none'">Manas Sav</b>
-<a href="#about" data-t="nA"></a><a href="#exp" data-t="nE"></a><a href="#skills" data-t="nS"></a><a href="#contact" data-t="nC"></a>
+<a href="#about" data-t="nA"></a><a href="#proj" data-t="nP"></a><a href="#skills" data-t="nS"></a><a href="#contact" data-t="nC"></a>
 <select id="lang" aria-label="Language"></select>
 <button class="t" id="th" aria-label="Theme">◐</button>
 </nav>
@@ -130,19 +208,8 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
 </div>
 </section>
 
-<section id="exp">
-<h2 data-t="exT"></h2>
-<div class="job"><div class="lgs"><span class="lg" style="--c:#0f766e" data-f="solugenix">Solugenix</span><span class="ar">→</span><span class="lg" style="--c:#00a3e0" data-f="marsh">Marsh McLennan</span></div><h3>Senior Software Engineer · Solugenix</h3><div class="m">UK Fiduciary &amp; Skelta (Marsh &amp; McLennan) · Indore · 07/2025 – <span data-t="pr"></span></div>
-<p data-t="j1"></p><ul><li>Java 17 Records &amp; Sealed Classes for type-safe Kafka claim events</li><li>Server-side pagination/sorting + DB indexing across Angular and Spring Boot</li><li>Docker → AWS ECR → Amazon EKS multi-cluster releases; Copilot-assisted tests lifted coverage 79% → 94%</li></ul></div>
-<div class="job"><div class="lgs"><span class="lg" style="--c:#007cc3" data-f="infosys">Infosys</span><span class="ar">→</span><span class="lg" style="--c:#cd040b" data-f="verizon">Verizon</span></div><h3>Associate Consultant · Infosys</h3><div class="m">Verizon Omega · Pune · 09/2023 – 07/2025</div>
-<p data-t="j2"></p><ul><li>Non-blocking Spring WebFlux / Reactor APIs for high-load, multi-node throughput</li><li>Experience-layer HLD cut payloads from 2MB to 160KB, plus Redis caching</li><li>Kafka partitions, consumer groups and transactional messaging; SonarQube quality gates in CI</li></ul></div>
-<div class="job"><div class="lgs"><span class="lg" style="--c:#c74634" data-f="oracle">Oracle</span><span class="ar">→</span><span class="lg" style="--c:#00aeef" data-f="barclays">Barclays</span></div><h3>Associate Consultant · Oracle</h3><div class="m">Barclays VAM · Pune · 05/2022 – 09/2023</div>
-<p data-t="j3"></p><ul><li>Java 17 pattern matching for CHAPS and BACS payment routing</li><li>Virtual Account Management module with Spring Data JPA hierarchies</li><li>Spring Security with OAuth2, JWT, TLS and OWASP; Oracle DB tuning</li></ul></div>
-<div class="job"><div class="lgs"><span class="lg" style="--c:#1a4ca1" data-f="cognizant">Cognizant</span><span class="ar">→</span><span class="lg" style="--c:#333" data-f="apple">Apple Inc.</span></div><h3>Programmer Analyst · Cognizant</h3><div class="m">Apple iLog Webservices · Chennai · 12/2020 – 05/2022</div>
-<p data-t="j4"></p><ul><li>MongoDB replication, sharding, indexing and aggregation pipelines</li><li>Exception-management framework improving reliability by 89%</li><li>Java 8 Streams/Lambdas modernization; ITSM-compliant Jenkins release pipelines</li></ul></div>
-<div class="note" data-t="note"></div>
-</section>
 
+<section id="proj"><h2 data-t="nP"></h2><div class="pgrid" id="pgrid"></div></section>
 <section id="skills">
 <h2 data-t="skT"></h2>
 <div class="grp"><h4>Backend</h4><span class="chip">Java 8/17/21</span><span class="chip">Spring Boot</span><span class="chip">Spring WebFlux</span><span class="chip">Spring Security</span><span class="chip">Spring Data JPA</span><span class="chip">Spring AI</span><span class="chip">Hibernate</span><span class="chip">JUnit</span><span class="chip">Mockito</span></div>
@@ -161,14 +228,28 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
 <a class="cert" href="https://me.developers.google.com/u/manassav" target="_blank" rel="noopener">Google Developer Badges ↗<br><small>Google Developer Program</small></a>
 </div>
 <h2 data-t="edT"></h2>
-<div class="cert" data-t="edu"></div>
+<div class="wal" id="wal"><div class="wst s2"></div><div class="wst s1"></div>
+<div class="wp" id="wp"><div class="sh"></div>
+<div class="wt"><span>🎓 Student Pass</span><span class="vf">Verified ✓</span></div>
+<div class="wu">Rajiv Gandhi Proudyogiki Vishwavidyalaya</div>
+<div class="wd">B.E. Computer Science &amp; Engineering</div>
+<div class="wr"><svg class="rings" viewBox="0 0 120 120" role="img" aria-label="CGPA 8.14 out of 10">
+<circle class="tk" cx="60" cy="60" r="52" stroke="#fa114f"/><circle class="rg r1" cx="60" cy="60" r="52" pathLength="100" stroke="#fa114f"/>
+<circle class="tk" cx="60" cy="60" r="40" stroke="#92e82a"/><circle class="rg r2" cx="60" cy="60" r="40" pathLength="100" stroke="#92e82a"/>
+<circle class="tk" cx="60" cy="60" r="28" stroke="#00d4ff"/><circle class="rg r3" cx="60" cy="60" r="28" pathLength="100" stroke="#00d4ff"/></svg>
+<div class="wf"><div><small>CLASS OF</small><b>2020</b></div><div><small>CITY</small><b>Bhopal</b></div><div><small>CGPA</small><b>8.14</b></div></div></div>
+<div class="lg2"><span style="--d:#fa114f">CGPA 8.14/10</span><span style="--d:#92e82a">4 yrs</span><span style="--d:#00d4ff">Degree</span></div>
+</div></div>
+<p class="cap" data-t="edu"></p>
 </section>
 
 <section id="contact">
 <h2 data-t="ctT"></h2>
-<a class="btn" href="mailto:Manas.sav@gmail.com">Manas.sav@gmail.com</a>
-<a class="btn o" href="tel:+918319138762">+91 8319138762</a>
-<a class="btn o" href="https://www.linkedin.com/in/manas-sav-06682399/" target="_blank" rel="noopener">LinkedIn profile</a>
+<p class="mk"><span data-t="mk"></span></p>
+<a class="cp" style="background:#f28f52" href="mailto:Manas.sav@gmail.com"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Email</a>
+
+<a class="cp" style="background:#f8c74e" href="https://www.linkedin.com/in/manas-sav-06682399/" target="_blank" rel="noopener"><b class="in">in</b>LinkedIn</a>
+<a class="cp" style="background:#e8a6c4" href="https://www.instagram.com/manassav_" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
 </section>
 </main>
 <footer>© 2026 Manas Sav · Indore, India</footer>
@@ -234,6 +315,56 @@ function type(L,x){if(x>=L.length)return;var li=L[x],t=li._t,k=0;li.classList.ad
 (function s(){k+=rm?t.length:1;li._a.textContent=t.slice(0,k);li._b.textContent=t.slice(k);if(k<t.length)setTimeout(s,16);else{li.classList.remove("cur");setTimeout(function(){type(L,x+1)},180)}})()}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);type([].slice.call(e.target.querySelectorAll("li")),0)}})},{threshold:.3});
 J.forEach(function(j){io.observe(j)})})();
+var MK={en:"Let’s make something matter.",de:"Lass uns etwas Bedeutsames schaffen.",fr:"Créons quelque chose qui compte.",es:"Creemos algo que importe.",it:"Facciamo qualcosa che conti.",pt:"Vamos criar algo que importe.",nl:"Laten we iets betekenisvols maken.",pl:"Stwórzmy coś, co ma znaczenie.",sv:"Låt oss skapa något som betyder något.",ro:"Hai să creăm ceva care contează.",cs:"Pojďme vytvořit něco, na čem záleží.",el:"Ας δημιουργήσουμε κάτι που μετράει.",da:"Lad os skabe noget, der betyder noget.",fi:"Tehdään jotain, millä on merkitystä."};
+Object.keys(MK).forEach(function(k){L[k][1].mk=MK[k]});
+(function(){var c=document.querySelector("#skills .certs");if(!c)return;
+c.classList.remove("certs");c.classList.add("chat");
+var B=[].slice.call(c.children),W=["Anthropic","Oracle","Oracle","Microsoft","Google"],E=["🎉","👍","❤️","👏","🔥"];
+var ts=document.createElement("div");ts.className="ts";ts.textContent="iMessage · Today";c.insertBefore(ts,c.firstChild);
+B.forEach(function(b,i){var s=i%2?"r":"l";b.classList.remove("rv","cert");b.classList.add("bub",s);b.style.transitionDelay="";
+b.querySelectorAll("br,small").forEach(function(x){x.remove()});
+var w=document.createElement("div");w.className="who "+s;w.textContent=W[i]||"";w.style.animationDelay=(i*.2)+"s";c.insertBefore(w,b);
+var t=document.createElement("span");t.className="tb";t.textContent=E[i%5];b.appendChild(t);b.style.animationDelay=(i*.2)+"s"});
+var ty=document.createElement("div");ty.className="typ";ty.innerHTML="<i></i><i></i><i></i>";ty.style.animationDelay=(B.length*.2)+"s";c.appendChild(ty);
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting){c.classList.add("go");o.disconnect()}},{threshold:.2}).observe(c)})();
+(function(){var i=new Image();i.onload=function(){try{var c=document.createElement("canvas"),x;c.width=c.height=64;x=c.getContext("2d");x.beginPath();x.arc(32,32,32,0,7);x.clip();x.drawImage(i,0,0,64,64);var f=document.getElementById("fav");f.type="image/png";f.href=c.toDataURL("image/png")}catch(e){}};i.src="MSLogo.webp"})();
+(function(){var w=document.getElementById("wal"),p=document.getElementById("wp"),hov=0;if(!w)return;
+function set(x,y){p.style.setProperty("--ry",(x*18)+"deg");p.style.setProperty("--rx",(-y*18)+"deg");p.style.setProperty("--mx",(x+.5)*100+"%");p.style.setProperty("--my",(y+.5)*100+"%")}
+w.addEventListener("pointermove",function(e){hov=1;var r=p.getBoundingClientRect();set((e.clientX-r.left)/r.width-.5,(e.clientY-r.top)/r.height-.5)});
+w.addEventListener("pointerleave",function(){hov=0;set(0,0)});
+addEventListener("deviceorientation",function(e){if(hov||e.gamma==null)return;set(Math.max(-.5,Math.min(.5,e.gamma/60)),Math.max(-.5,Math.min(.5,(e.beta-45)/60)))});
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting){w.classList.add("go");o.disconnect()}},{threshold:.3}).observe(w)})();
+var NP={en:"Projects",de:"Projekte",fr:"Projets",es:"Proyectos",it:"Progetti",pt:"Projetos",nl:"Projecten",pl:"Projekty",sv:"Projekt",ro:"Proiecte",cs:"Projekty",el:"Έργα",da:"Projekter",fi:"Projektit"};
+Object.keys(NP).forEach(function(k){L[k][1].nP=NP[k]});
+(function(){var D=[
+{n:"Experience Layer",s:"Smaller payloads, faster UIs",co:"Verizon",st:"Java · Redis",im:"2MB→160KB",il:"Payload size",fl:["UI","Experience layer","Redis cache","Services"],b:["Proposed and designed the HLD for an experience layer between backend services and the UI","Filters and reshapes responses, cutting payloads from 2MB to 160KB","Redis cache for static metadata to reduce response times"],w:"Infosys · Sep 2023 – Jul 2025",ic:"⚡",c:["#2563eb","#7c3aed"]},
+{n:"Claims Status Table",s:"Fast browsing of huge claim lists",co:"Marsh McLennan",st:"Angular · Spring Boot",im:"Faster loads",il:"Large claim datasets",fl:["Angular","Spring Boot API","Indexed DB"],b:["Server-side pagination and sorting across Angular and Spring Boot APIs","Database indexes on frequently queried fields","Less unnecessary data transfer, faster retrieval of large claim datasets"],w:"Solugenix · Jul 2025 – Present",ic:"📋",c:["#0f766e","#2563eb"]},
+{n:"Claims Event Pipeline",s:"Type-safe Kafka events",co:"Marsh McLennan",st:"Java 17 · Kafka",im:"Type-safe",il:"Compile-time safety",fl:["Producer","Kafka topic","Consumers"],b:["Modernized Kafka payload models with Java 17 Records for immutable data transfer","Sealed Classes for controlled claim-status hierarchies","Schema versioning and contract validation keep services backward compatible"],w:"Solugenix · Jul 2025 – Present",ic:"🔗",c:["#0891b2","#1e3a8a"]},
+{n:"Order Pipeline",s:"Orders that never half-complete",co:"Verizon",st:"Kafka · RabbitMQ",im:"All-or-nothing",il:"Transactional orders",fl:["Orders","Kafka partitions","Workers","Stock"],b:["Distributed high-volume orders across workers with Kafka partitions and consumer groups","Retries and failure handling, with RabbitMQ across the microservices topology","Kafka transactions so order placement and stock deduction succeed or roll back together"],w:"Infosys · Sep 2023 – Jul 2025",ic:"📦",c:["#c2410c","#be123c"]},
+{n:"Virtual Accounts",s:"Multi-tier vendor sub-accounts",co:"Barclays",st:"Spring Data JPA · Oracle DB",im:"Multi-tier",il:"Account hierarchy",fl:["Corporate account","VAM module","Vendor sub-accounts"],b:["Engineered the VAM module so corporate accounts route and manage daily transactions","Self-referencing hierarchies with Spring Data JPA","Java 17 pattern matching for CHAPS and BACS payment routing"],w:"Oracle · May 2022 – Sep 2023",ic:"🏦",c:["#be123c","#7c3aed"]},
+{n:"Exception Framework",s:"Know what broke, fast",co:"Apple",st:"Java · Spring · MongoDB",im:"+89%",il:"System reliability",fl:["Input","Validation","Exception log"],b:["Designed a framework that tracks and logs invalid inputs","Improved system reliability by 89%","Accelerated customer-issue resolution"],w:"Cognizant · Dec 2020 – May 2022",ic:"🛠️",c:["#1e3a8a","#0891b2"]}];
+var g=document.getElementById("pgrid"),rm=matchMedia("(prefers-reduced-motion:reduce)").matches,cur=null;
+function esc(t){var d=document.createElement("div");d.textContent=t;return d.innerHTML}
+function chips(a){return a.map(function(x){return '<i class="fb">'+esc(x)+'</i>'})}
+function html(p){var sh='<div class="shot" style="background:linear-gradient(160deg,'+p.c[0]+','+p.c[1]+')"><b class="big">'+esc(p.im)+'</b><span>'+esc(p.il)+'</span></div><div class="shot" style="background:linear-gradient(160deg,'+p.c[1]+','+p.c[0]+')">'+chips(p.fl).join('<em>↓</em>')+'</div><div class="shot dk"><b>'+esc(p.co)+'</b>'+chips(p.st.split(" · ")).join("")+'</div>';
+return '<button class="x" aria-label="Close">✕</button><div class="pn"><div class="ph"><div class="ic" style="background:linear-gradient(135deg,'+p.c[1]+','+p.c[0]+')">'+p.ic+'</div><div><h3>'+esc(p.n)+'</h3><p>'+esc(p.s)+'</p><span class="get">GET</span></div></div><div class="cells"><div><small>COMPANY</small><b>'+esc(p.co)+'</b></div><div><small>STACK</small><b>'+esc(p.st)+'</b></div><div><small>IMPACT</small><b>'+esc(p.im)+'</b></div></div><h4>Preview</h4><div class="shots">'+sh+'</div><h4>What’s New</h4><small class="vr">'+esc(p.w)+'</small><ul class="wn">'+p.b.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul></div>'}
+var LG={"Experience Layer":"verizon","Claims Status Table":"marsh","Claims Event Pipeline":"marsh","Order Pipeline":"verizon","Virtual Accounts":"barclays","Exception Framework":"apple"};
+function logo(el,p){var f=LG[p.n],c=[f+".webp",f+".png"],n=0,i=new Image();i.alt=p.co;i.onload=function(){el.textContent="";el.classList.add("lgi");el.appendChild(i)};i.onerror=function(){if(++n<c.length)i.src=c[n]};i.src=c[0]}
+function box(){var w=innerWidth,h=innerHeight;return w<700?[0,0,w,h,0]:[Math.max(0,(w-860)/2),24,Math.min(860,w),h-48,28]}
+function typeIt(s){var L=[].slice.call(s.querySelectorAll(".wn li"));L.forEach(function(li){var t=li.textContent,a=document.createElement("span"),b=document.createElement("span");li.textContent="";b.className="gh";b.textContent=t;li.appendChild(a);li.appendChild(b);li._t=t;li._a=a;li._b=b});
+function nx(x){if(!cur||cur.s!==s||x>=L.length)return;var li=L[x],t=li._t,k=0;li.classList.add("cur");(function st(){if(!cur||cur.s!==s)return;k+=rm?t.length:1;li._a.textContent=t.slice(0,k);li._b.textContent=t.slice(k);if(k<t.length)setTimeout(st,14);else{li.classList.remove("cur");setTimeout(function(){nx(x+1)},150)}})()}
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();nx(0)}},{root:s,threshold:.5}).observe(s.querySelector(".wn"))}
+function open(p,c){if(cur)return;var r=c.getBoundingClientRect(),bd=document.createElement("div"),s=document.createElement("div");bd.className="bd";s.className="sheet";
+s.style.cssText="--c1:"+p.c[0]+";--c2:"+p.c[1]+";top:"+r.top+"px;left:"+r.left+"px;width:"+r.width+"px;height:"+r.height+"px;border-radius:28px";
+s.innerHTML=html(p);logo(s.querySelector(".ic"),p);document.body.appendChild(bd);document.body.appendChild(s);document.body.style.overflow="hidden";c.style.visibility="hidden";cur={c:c,s:s,bd:bd};void s.offsetWidth;
+var b=box();s.style.top=b[1]+"px";s.style.left=b[0]+"px";s.style.width=b[2]+"px";s.style.height=b[3]+"px";s.style.borderRadius=b[4]+"px";bd.style.opacity=1;
+setTimeout(function(){s.classList.add("on");typeIt(s)},450);
+s.querySelector(".x").onclick=close;bd.onclick=close;s.querySelector(".get").onclick=function(){close();setTimeout(function(){document.getElementById("contact").scrollIntoView({behavior:"smooth"})},620)}}
+function close(){if(!cur)return;var o=cur,r=o.c.getBoundingClientRect(),s=o.s;cur=null;s.classList.remove("on");s.scrollTop=0;s.style.top=r.top+"px";s.style.left=r.left+"px";s.style.width=r.width+"px";s.style.height=r.height+"px";s.style.borderRadius="28px";o.bd.style.opacity=0;setTimeout(function(){o.c.style.visibility="";s.remove();o.bd.remove();document.body.style.overflow=""},560)}
+addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+D.forEach(function(p){var c=document.createElement("div");c.className="tc";c.tabIndex=0;c.setAttribute("role","button");c.style.setProperty("--c1",p.c[0]);c.style.setProperty("--c2",p.c[1]);
+c.innerHTML='<div class="tl">PROJECT · '+esc(p.co.toUpperCase())+'</div><div class="ti">'+p.ic+'</div><div class="tt"><h3>'+esc(p.n)+'</h3><p>'+esc(p.s)+'</p><span class="get">GET</span></div>';
+c.onclick=function(){open(p,c)};c.onkeydown=function(e){if(e.key==="Enter")open(p,c)};logo(c.querySelector(".ti"),p);g.appendChild(c)})})();
 var sel=document.getElementById("lang");
 Object.keys(L).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=L[k][0];sel.appendChild(o)});
 function apply(k){
